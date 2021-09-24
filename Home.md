@@ -4,7 +4,7 @@
 ## Course: {BSc (Hons) Computing}
 I have been interested in using and working with computers for many years. In my spare time I like to build, upgrade and repair computers. I wanted to advance my career in computing and a degree in computing will open doors and advance my knowledge and skill base.
 ## CO452 Lesson : {Fri 10:00 Andrew}
-1. [App21-01-Enrollments]()   
+1. [App21-01-Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
