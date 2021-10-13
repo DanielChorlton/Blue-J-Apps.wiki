@@ -33,11 +33,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
+![Enrolments Tests Stage 1](https://github.com/DanielChorlton/Blue-J-Apps/blob/master/app211-enrollments/Screenshots/App21-01%20objectbench.PNG)    
 
 *To be replaced by a link to the students own text file*  
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
+[Tests Stage 1](https://github.com/DanielChorlton/Blue-J-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
 
 ## New Requirements
 1. A new class called Module
@@ -62,12 +62,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot including the students own details*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
+![Enrolments Tests Stage 2](https://github.com/DanielChorlton/Blue-J-Apps/blob/master/app211-enrollments/Screenshots/App21-01%20objectbench%20test%202.PNG)    
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 2](https://github.com/DanielChorlton/Blue-J-Apps/blob/master/app211-enrollments/tests/Tests02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
